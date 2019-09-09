@@ -4,9 +4,11 @@ Survey service developed as backend Service consists of API's for creating surve
 
 This service is developed following micro service architecture. with following services
 * Survey Service :
+  * **Link** : [Survey Service Repo](https://github.com/MLS-CS/survey-service)
   * **Function** : provides API's to create/update survey, and also to add/remove/update questions and answers.
   * **Note** : Survey service will be primarily used by users/customers who want to create surveys. hence this service can be isolated from submission and analysis operation.
-
+  
 * Survey Submission Service :
+  * **Link** : [Survey Analysis Service Repo](https://github.com/MLS-CS/survey-analysis-service)
   * **Function** : provides API's to submit the survey.
   * **Note** : Survey submission service will be consumed by users to provide answers to the surveys.It is dependent on survey service for fetching survey information, but works independently of analysis service.
