@@ -12,9 +12,9 @@ This service is developed following micro service architecture. with following s
 * Survey Submission Service :
   * **Link** : [Survey Submission Service Repo](https://github.com/MLS-CS/survey-submission-service)
   * **Function** : provides API's to submit the survey.
-  * **Note** : Survey submission service will be consumed by users to provide answers to the surveys. It is dependent on survey service for fetching survey information, but works independently of analysis service.
+  * **Note** : Survey submission service will be consumed by users to provide answers to the surveys. It can be dependent on survey service for fetching survey information, but works independent of analysis service.
 
 * Survey Analysis Service :
   * **Link** : [Survey Analysis Service Repo](https://github.com/MLS-CS/survey-analysis-service)
   * **Function** : provides API's to analyse the survey.
-  * **Note** : Survey submission service will be consumed by users to provide answers to the surveys. It is dependent on survey service for fetching survey information, but works independently of analysis service.
+  * **Note** : Survey analysis service will be consumed by admins/customers to analyse the submitted surveys. It can be dependent on survey service for fetching/validating survey information , but works independent of submission service.
